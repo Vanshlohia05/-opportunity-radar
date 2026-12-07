@@ -3,7 +3,14 @@
   <title>OpportunityRadar — fresh internships, fellowships, apprenticeships & scholarships</title>
   <link>https://opportunityradar.example</link>
   <description>Auto-updated every 3 hours. Be the first to know.</description>
-  <lastBuildDate>Sun, 06 Dec 2026 17:56:20 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 00:18:02 GMT</lastBuildDate>
+    <item>
+      <title>[internship] Service Operations Intern — Philips</title>
+      <link>https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710</link>
+      <guid isPermaLink="false">421512aeab00ed8b</guid>
+      <pubDate>Sun, 06 Dec 2026 23:21:19 GMT</pubDate>
+      <description>Service Operations Intern</description>
+    </item>
     <item>
       <title>[scholarship] WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend) — Opportunities For Africans</title>
       <link>https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/</link>
@@ -1046,12 +1053,5 @@
       <guid isPermaLink="false">47893d200df33681</guid>
       <pubDate>Fri, 04 Dec 2026 02:26:35 GMT</pubDate>
       <description>Software Engineer Intern - Robotaxi</description>
-    </item>
-    <item>
-      <title>[internship] Hardware Intern - Electrical - Embedded Systems — CHIRP Robotics</title>
-      <link>https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply</link>
-      <guid isPermaLink="false">0750fd876d00a9ec</guid>
-      <pubDate>Fri, 04 Dec 2026 02:23:03 GMT</pubDate>
-      <description>Hardware Intern - Electrical - Embedded Systems</description>
     </item>
 </channel></rss>
