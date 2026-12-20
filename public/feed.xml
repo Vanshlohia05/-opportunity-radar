@@ -3,7 +3,21 @@
   <title>OpportunityRadar — fresh internships, fellowships, apprenticeships & scholarships</title>
   <link>https://opportunityradar.example</link>
   <description>Auto-updated every 3 hours. Be the first to know.</description>
-  <lastBuildDate>Sat, 19 Dec 2026 23:53:43 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:08:47 GMT</lastBuildDate>
+    <item>
+      <title>[internship] Machine Learning Engineer Intern — Noialabs</title>
+      <link>https://www.arbeitnow.fr/jobs/companies/noialabs/machine-learning-engineer-intern-paris-417923</link>
+      <guid isPermaLink="false">0f7b36dc3ff9efdd</guid>
+      <pubDate>Sun, 20 Dec 2026 00:40:21 GMT</pubDate>
+      <description>About Noïa Labs Noïa Labs is an early-stage neurotechnology company building the next generation of human-AI interfaces. We are tackling a fundamental challenge at the intersection of neuroscience...</description>
+    </item>
+    <item>
+      <title>[internship] Afstudeerstage Systems &amp; Control - Slimme wisselverwarming — Movares</title>
+      <link>https://www.arbeitnow.nl/jobs/companies/movares/afstudeerstage-systems-control-slimme-wisselverwarming-utrecht-407694</link>
+      <guid isPermaLink="false">2979003efb51ca61</guid>
+      <pubDate>Sun, 20 Dec 2026 00:32:01 GMT</pubDate>
+      <description>Jouw impact bij Movares Maak wisselverwarming slimmer en bespaar energie op het spoor. Dit ga je doen bij Movares je analyseert weerdata en gegevens van wisselverwarming en onderzoekt verbanden; je...</description>
+    </item>
     <item>
       <title>[internship] Signal Integrity Engineer Intern — Astera Labs</title>
       <link>https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005</link>
@@ -1039,19 +1053,5 @@
       <guid isPermaLink="false">45b9d4c51cff7af1</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>Student Assistant Intern - High-Frequency ASIC Design</description>
-    </item>
-    <item>
-      <title>[internship] Data Analyst Intern - Operations — Envita Solutions</title>
-      <link>https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938</link>
-      <guid isPermaLink="false">56f5aeb8714b0215</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Data Analyst Intern - Operations</description>
-    </item>
-    <item>
-      <title>[internship] Software Intern - Multiple Teams — Boston Dynamics</title>
-      <link>https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1</link>
-      <guid isPermaLink="false">710801edc256c15e</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Software Intern - Multiple Teams</description>
     </item>
 </channel></rss>
